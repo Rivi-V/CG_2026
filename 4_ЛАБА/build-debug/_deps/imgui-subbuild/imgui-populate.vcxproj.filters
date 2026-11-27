@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\F8902\kg\vulkan-starter-app\4_ЛАБА\build-debug\_deps\imgui-subbuild\CMakeFiles\692d93e7424f857eb844debef1f34443\imgui-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\F8902\kg\vulkan-starter-app\4_ЛАБА\build-debug\_deps\imgui-subbuild\CMakeFiles\692d93e7424f857eb844debef1f34443\imgui-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\F8902\kg\vulkan-starter-app\4_ЛАБА\build-debug\_deps\imgui-subbuild\CMakeFiles\692d93e7424f857eb844debef1f34443\imgui-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\F8902\kg\vulkan-starter-app\4_ЛАБА\build-debug\_deps\imgui-subbuild\CMakeFiles\692d93e7424f857eb844debef1f34443\imgui-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\F8902\kg\vulkan-starter-app\4_ЛАБА\build-debug\_deps\imgui-subbuild\CMakeFiles\692d93e7424f857eb844debef1f34443\imgui-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\F8902\kg\vulkan-starter-app\4_ЛАБА\build-debug\_deps\imgui-subbuild\CMakeFiles\692d93e7424f857eb844debef1f34443\imgui-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\F8902\kg\vulkan-starter-app\4_ЛАБА\build-debug\_deps\imgui-subbuild\CMakeFiles\692d93e7424f857eb844debef1f34443\imgui-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\F8902\kg\vulkan-starter-app\4_ЛАБА\build-debug\_deps\imgui-subbuild\CMakeFiles\692d93e7424f857eb844debef1f34443\imgui-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\F8902\kg\vulkan-starter-app\4_ЛАБА\build-debug\_deps\imgui-subbuild\CMakeFiles\0a009efc4ef8272ec45163213ead6cc8\imgui-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\F8902\kg\vulkan-starter-app\4_ЛАБА\build-debug\_deps\imgui-subbuild\CMakeFiles\d5b9daa6604c5b66a182592d29824ed2\imgui-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\F8902\kg\vulkan-starter-app\4_ЛАБА\build-debug\_deps\imgui-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\F8902\kg\vulkan-starter-app\4_ЛАБА\build-debug\_deps\imgui-subbuild\CMakeFiles\imgui-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{CA783FA1-976B-3928-8324-2DFA9AA8A63A}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

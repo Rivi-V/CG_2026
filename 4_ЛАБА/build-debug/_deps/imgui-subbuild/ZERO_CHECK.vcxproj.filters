@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\F8902\kg\vulkan-starter-app\4_ЛАБА\build-debug\_deps\imgui-subbuild\CMakeFiles\d5b9daa6604c5b66a182592d29824ed2\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{CA783FA1-976B-3928-8324-2DFA9AA8A63A}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

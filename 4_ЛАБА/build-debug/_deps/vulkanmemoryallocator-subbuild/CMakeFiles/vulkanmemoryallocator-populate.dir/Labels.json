@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/vulkanmemoryallocator-populate"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/ce16752724e2937271f74ce7e442d773/vulkanmemoryallocator-populate.rule"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/21ec491ba0e0db30d174bc2672521156/vulkanmemoryallocator-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/0c322c87dd7c910925dcac7a3927b452/vulkanmemoryallocator-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/0c322c87dd7c910925dcac7a3927b452/vulkanmemoryallocator-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/0c322c87dd7c910925dcac7a3927b452/vulkanmemoryallocator-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/0c322c87dd7c910925dcac7a3927b452/vulkanmemoryallocator-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/0c322c87dd7c910925dcac7a3927b452/vulkanmemoryallocator-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/0c322c87dd7c910925dcac7a3927b452/vulkanmemoryallocator-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/0c322c87dd7c910925dcac7a3927b452/vulkanmemoryallocator-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/0c322c87dd7c910925dcac7a3927b452/vulkanmemoryallocator-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"vulkanmemoryallocator-populate"
+		],
+		"name" : "vulkanmemoryallocator-populate"
+	}
+}

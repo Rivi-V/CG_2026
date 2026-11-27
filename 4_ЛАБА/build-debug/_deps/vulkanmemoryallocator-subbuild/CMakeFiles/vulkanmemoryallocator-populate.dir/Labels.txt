@@ -1,0 +1,14 @@
+# Target labels
+ vulkanmemoryallocator-populate
+# Source files and their labels
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/vulkanmemoryallocator-populate
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/ce16752724e2937271f74ce7e442d773/vulkanmemoryallocator-populate.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/21ec491ba0e0db30d174bc2672521156/vulkanmemoryallocator-populate-complete.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/0c322c87dd7c910925dcac7a3927b452/vulkanmemoryallocator-populate-build.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/0c322c87dd7c910925dcac7a3927b452/vulkanmemoryallocator-populate-configure.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/0c322c87dd7c910925dcac7a3927b452/vulkanmemoryallocator-populate-download.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/0c322c87dd7c910925dcac7a3927b452/vulkanmemoryallocator-populate-install.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/0c322c87dd7c910925dcac7a3927b452/vulkanmemoryallocator-populate-mkdir.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/0c322c87dd7c910925dcac7a3927b452/vulkanmemoryallocator-populate-patch.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/0c322c87dd7c910925dcac7a3927b452/vulkanmemoryallocator-populate-test.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/0c322c87dd7c910925dcac7a3927b452/vulkanmemoryallocator-populate-update.rule

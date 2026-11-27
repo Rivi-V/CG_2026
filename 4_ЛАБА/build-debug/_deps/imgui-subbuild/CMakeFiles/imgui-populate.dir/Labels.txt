@@ -1,0 +1,14 @@
+# Target labels
+ imgui-populate
+# Source files and their labels
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/imgui-subbuild/CMakeFiles/imgui-populate
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/imgui-subbuild/CMakeFiles/d5b9daa6604c5b66a182592d29824ed2/imgui-populate.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/imgui-subbuild/CMakeFiles/0a009efc4ef8272ec45163213ead6cc8/imgui-populate-complete.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/imgui-subbuild/CMakeFiles/692d93e7424f857eb844debef1f34443/imgui-populate-build.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/imgui-subbuild/CMakeFiles/692d93e7424f857eb844debef1f34443/imgui-populate-configure.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/imgui-subbuild/CMakeFiles/692d93e7424f857eb844debef1f34443/imgui-populate-download.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/imgui-subbuild/CMakeFiles/692d93e7424f857eb844debef1f34443/imgui-populate-install.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/imgui-subbuild/CMakeFiles/692d93e7424f857eb844debef1f34443/imgui-populate-mkdir.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/imgui-subbuild/CMakeFiles/692d93e7424f857eb844debef1f34443/imgui-populate-patch.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/imgui-subbuild/CMakeFiles/692d93e7424f857eb844debef1f34443/imgui-populate-test.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/imgui-subbuild/CMakeFiles/692d93e7424f857eb844debef1f34443/imgui-populate-update.rule

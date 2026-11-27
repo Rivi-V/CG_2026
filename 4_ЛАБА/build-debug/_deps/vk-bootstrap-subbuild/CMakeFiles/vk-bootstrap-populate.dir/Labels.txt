@@ -1,0 +1,14 @@
+# Target labels
+ vk-bootstrap-populate
+# Source files and their labels
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/vk-bootstrap-populate
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/709d45ed98becbac23d52d522178619c/vk-bootstrap-populate.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/4a118bfc8c80087d60d77428ce6e4e5b/vk-bootstrap-populate-complete.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/5245dfe00752a0b29fda8ee37e63bc37/vk-bootstrap-populate-build.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/5245dfe00752a0b29fda8ee37e63bc37/vk-bootstrap-populate-configure.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/5245dfe00752a0b29fda8ee37e63bc37/vk-bootstrap-populate-download.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/5245dfe00752a0b29fda8ee37e63bc37/vk-bootstrap-populate-install.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/5245dfe00752a0b29fda8ee37e63bc37/vk-bootstrap-populate-mkdir.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/5245dfe00752a0b29fda8ee37e63bc37/vk-bootstrap-populate-patch.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/5245dfe00752a0b29fda8ee37e63bc37/vk-bootstrap-populate-test.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/5245dfe00752a0b29fda8ee37e63bc37/vk-bootstrap-populate-update.rule

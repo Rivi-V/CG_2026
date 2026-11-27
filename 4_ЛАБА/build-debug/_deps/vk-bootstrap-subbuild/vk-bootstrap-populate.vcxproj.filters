@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\F8902\kg\vulkan-starter-app\4_ЛАБА\build-debug\_deps\vk-bootstrap-subbuild\CMakeFiles\5245dfe00752a0b29fda8ee37e63bc37\vk-bootstrap-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\F8902\kg\vulkan-starter-app\4_ЛАБА\build-debug\_deps\vk-bootstrap-subbuild\CMakeFiles\5245dfe00752a0b29fda8ee37e63bc37\vk-bootstrap-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\F8902\kg\vulkan-starter-app\4_ЛАБА\build-debug\_deps\vk-bootstrap-subbuild\CMakeFiles\5245dfe00752a0b29fda8ee37e63bc37\vk-bootstrap-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\F8902\kg\vulkan-starter-app\4_ЛАБА\build-debug\_deps\vk-bootstrap-subbuild\CMakeFiles\5245dfe00752a0b29fda8ee37e63bc37\vk-bootstrap-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\F8902\kg\vulkan-starter-app\4_ЛАБА\build-debug\_deps\vk-bootstrap-subbuild\CMakeFiles\5245dfe00752a0b29fda8ee37e63bc37\vk-bootstrap-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\F8902\kg\vulkan-starter-app\4_ЛАБА\build-debug\_deps\vk-bootstrap-subbuild\CMakeFiles\5245dfe00752a0b29fda8ee37e63bc37\vk-bootstrap-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\F8902\kg\vulkan-starter-app\4_ЛАБА\build-debug\_deps\vk-bootstrap-subbuild\CMakeFiles\5245dfe00752a0b29fda8ee37e63bc37\vk-bootstrap-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\F8902\kg\vulkan-starter-app\4_ЛАБА\build-debug\_deps\vk-bootstrap-subbuild\CMakeFiles\5245dfe00752a0b29fda8ee37e63bc37\vk-bootstrap-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\F8902\kg\vulkan-starter-app\4_ЛАБА\build-debug\_deps\vk-bootstrap-subbuild\CMakeFiles\4a118bfc8c80087d60d77428ce6e4e5b\vk-bootstrap-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\F8902\kg\vulkan-starter-app\4_ЛАБА\build-debug\_deps\vk-bootstrap-subbuild\CMakeFiles\709d45ed98becbac23d52d522178619c\vk-bootstrap-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\F8902\kg\vulkan-starter-app\4_ЛАБА\build-debug\_deps\vk-bootstrap-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\F8902\kg\vulkan-starter-app\4_ЛАБА\build-debug\_deps\vk-bootstrap-subbuild\CMakeFiles\vk-bootstrap-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{D374614F-64BB-3922-A5C2-A77B033E6CAE}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

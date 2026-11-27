@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/imgui-subbuild/CMakeFiles/imgui-populate"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/imgui-subbuild/CMakeFiles/d5b9daa6604c5b66a182592d29824ed2/imgui-populate.rule"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/imgui-subbuild/CMakeFiles/0a009efc4ef8272ec45163213ead6cc8/imgui-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/imgui-subbuild/CMakeFiles/692d93e7424f857eb844debef1f34443/imgui-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/imgui-subbuild/CMakeFiles/692d93e7424f857eb844debef1f34443/imgui-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/imgui-subbuild/CMakeFiles/692d93e7424f857eb844debef1f34443/imgui-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/imgui-subbuild/CMakeFiles/692d93e7424f857eb844debef1f34443/imgui-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/imgui-subbuild/CMakeFiles/692d93e7424f857eb844debef1f34443/imgui-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/imgui-subbuild/CMakeFiles/692d93e7424f857eb844debef1f34443/imgui-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/imgui-subbuild/CMakeFiles/692d93e7424f857eb844debef1f34443/imgui-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/imgui-subbuild/CMakeFiles/692d93e7424f857eb844debef1f34443/imgui-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"imgui-populate"
+		],
+		"name" : "imgui-populate"
+	}
+}

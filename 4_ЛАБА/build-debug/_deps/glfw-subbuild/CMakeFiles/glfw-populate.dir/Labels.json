@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/glfw-subbuild/CMakeFiles/glfw-populate"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/glfw-subbuild/CMakeFiles/d9b8146e2a98cba519155e6177ae6e3e/glfw-populate.rule"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/glfw-subbuild/CMakeFiles/4d3afd87604ae58adc14f47bce860274/glfw-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/glfw-subbuild/CMakeFiles/3be5acf996d328edff37be96bda9c0fd/glfw-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/glfw-subbuild/CMakeFiles/3be5acf996d328edff37be96bda9c0fd/glfw-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/glfw-subbuild/CMakeFiles/3be5acf996d328edff37be96bda9c0fd/glfw-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/glfw-subbuild/CMakeFiles/3be5acf996d328edff37be96bda9c0fd/glfw-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/glfw-subbuild/CMakeFiles/3be5acf996d328edff37be96bda9c0fd/glfw-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/glfw-subbuild/CMakeFiles/3be5acf996d328edff37be96bda9c0fd/glfw-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/glfw-subbuild/CMakeFiles/3be5acf996d328edff37be96bda9c0fd/glfw-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/F8902/kg/vulkan-starter-app/4_\u041b\u0410\u0411\u0410/build-debug/_deps/glfw-subbuild/CMakeFiles/3be5acf996d328edff37be96bda9c0fd/glfw-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"glfw-populate"
+		],
+		"name" : "glfw-populate"
+	}
+}

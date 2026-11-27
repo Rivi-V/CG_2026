@@ -1,0 +1,48 @@
+^C:\USERS\F8902\KG\VULKAN-STARTER-APP\4_ЛАБА\BUILD-DEBUG\CMAKEFILES\5BAD59C63F4CE29C25F79EF2E51D7198\CONE.FRAG.SPV.RULE
+setlocal
+glslc C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/shaders/cone.frag -o C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/shaders/cone.frag.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\F8902\KG\VULKAN-STARTER-APP\4_ЛАБА\BUILD-DEBUG\CMAKEFILES\5BAD59C63F4CE29C25F79EF2E51D7198\CONE.VERT.SPV.RULE
+setlocal
+glslc C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/shaders/cone.vert -o C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/shaders/cone.vert.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\F8902\KG\VULKAN-STARTER-APP\4_ЛАБА\BUILD-DEBUG\CMAKEFILES\5BAD59C63F4CE29C25F79EF2E51D7198\SHADOW.VERT.SPV.RULE
+setlocal
+glslc C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/shaders/shadow.vert -o C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/shaders/shadow.vert.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\F8902\KG\VULKAN-STARTER-APP\4_ЛАБА\BUILD-DEBUG\CMAKEFILES\74CF896107C5E4362EBA2C909B788783\SHADERS.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\F8902\KG\VULKAN-STARTER-APP\4_ЛАБА\CMAKELISTS.TXT
+setlocal
+"D:\Program Files\CMake\bin\cmake.exe" -SC:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА -BC:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug --check-stamp-file C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

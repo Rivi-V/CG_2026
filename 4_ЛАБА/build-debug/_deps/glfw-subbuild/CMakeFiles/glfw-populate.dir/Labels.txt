@@ -1,0 +1,14 @@
+# Target labels
+ glfw-populate
+# Source files and their labels
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/glfw-subbuild/CMakeFiles/glfw-populate
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/glfw-subbuild/CMakeFiles/d9b8146e2a98cba519155e6177ae6e3e/glfw-populate.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/glfw-subbuild/CMakeFiles/4d3afd87604ae58adc14f47bce860274/glfw-populate-complete.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/glfw-subbuild/CMakeFiles/3be5acf996d328edff37be96bda9c0fd/glfw-populate-build.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/glfw-subbuild/CMakeFiles/3be5acf996d328edff37be96bda9c0fd/glfw-populate-configure.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/glfw-subbuild/CMakeFiles/3be5acf996d328edff37be96bda9c0fd/glfw-populate-download.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/glfw-subbuild/CMakeFiles/3be5acf996d328edff37be96bda9c0fd/glfw-populate-install.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/glfw-subbuild/CMakeFiles/3be5acf996d328edff37be96bda9c0fd/glfw-populate-mkdir.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/glfw-subbuild/CMakeFiles/3be5acf996d328edff37be96bda9c0fd/glfw-populate-patch.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/glfw-subbuild/CMakeFiles/3be5acf996d328edff37be96bda9c0fd/glfw-populate-test.rule
+C:/Users/F8902/kg/vulkan-starter-app/4_ЛАБА/build-debug/_deps/glfw-subbuild/CMakeFiles/3be5acf996d328edff37be96bda9c0fd/glfw-populate-update.rule
